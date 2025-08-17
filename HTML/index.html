@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Cat Photo App</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Hello world</h1>
+        <h2>CatPhotoApp</h2>
+        <main>
+        <h3>Cat Photos</h3>
+        <!--Add link to cat photos-->
+        <p>Click here to view more <a href="#" target="_blank">Cat Photos</a></p>
+        <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlZB_S6_3m_vdaLWrF21HWQqxZsnYp1xSEKQ&s" alt="cute cat"> </a>
+        <h3>Cat List</h3> 
+        <div class="lists">
+        <p>Things cat <em>love</em>:</p>
+        <ul>
+            <li>Catnip</li>
+            <li>Laser pointers</li>
+            <li>Fish</li>
+            <li>Cat grass</li>
+            <li>Cardboard boxes</li>
+        </ul>
+        <img src="images/fish.jpg" alt="fish">
+        <p>Things cat <strong>hate</strong>:</p>
+        <ol>
+            <li>Dogs</li>
+            <li>Vacuum cleaners</li>
+            <li>Water</li>
+            <li>Citrus</li>
+            <li>Being ignored</li>
+        </ol>
+        </div>
+        <img src="images/cat.jpg" alt="cat">
+        <form action="/submit-cat-photo">
+           <label for="indoor"> <input type="radio" id="indoor" name="indoor-outdoor" checked> Indoor</label><br>
+             <label for="outdoor"><input type="radio" id="outdoor" name="indoor-outdoor"> Outdoor</label><br>
+             <label for="loving"> <input type="checkbox" id="loving" name="personality" checked> Loving</label><br>
+            <label for="lazy"><input type="checkbox" id="lazy" name="personality"> Lazy</label><br>
+            <label for="energetic"><input type="checkbox" id="energetic" name="personality"> Energetic</label><br>
+            <input type="text" placeholder="cat photo url"><br>
+            <button type="submit">SUBMIT</button>
+        </form>
+        </main>
+        <footer>
+            <p><small>No Copyright- <a href="https://freecodecamp.org">Freecodecamp</a></small></p>
+        </footer>
+        </body>
+    </html>
